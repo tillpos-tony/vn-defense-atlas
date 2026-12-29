@@ -11,6 +11,7 @@ English | [Tiếng Việt](README.vi.md)
 | [HVSN](HVSN/) | Multipurpose anti-submarine frigate |
 | [VSSL-01](VSSL-01/) | Cổ Loa rocket launcher truck, deployed and stowed |
 | [VSS-01](VSS-01/) | Tia Chớp missile, carried by the VSSL-01 |
+| [XTC-02](XTC-02/) | 4x4 amphibious armoured personnel carrier |
 | [XTC-03](XTC-03/) | 8x8 amphibious armoured personnel carrier |
 
 ## Using the models
@@ -22,7 +23,7 @@ Each asset folder has a `preview.png` and two sets of files:
 | `print/` | STL, 3MF | Scaled, in millimetres | 3D printing |
 | `vfx/` | GLB, USDZ | Full scale, in metres, with materials | Rendering, games, AR |
 
-`HVSN` prints at 1:350. `VSSL-01`, `VSS-01` and `XTC-03` print at 1:35, so they fit together as a set.
+`HVSN` prints at 1:350. `VSSL-01`, `VSS-01`, `XTC-02` and `XTC-03` print at 1:35, so they fit together as a set.
 
 **The print files are not print-ready.** They contain loose pieces and details too thin to print at scale.
 Read "Print notes" in the asset's `SPEC.md` before slicing.

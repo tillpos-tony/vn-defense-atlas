@@ -11,6 +11,7 @@ Mô hình 3D các sản phẩm công nghiệp quốc phòng Việt Nam, dùng ch
 | [HVSN](HVSN/) | Tàu hộ vệ săn ngầm đa năng |
 | [VSSL-01](VSSL-01/) | Xe phóng tên lửa Cổ Loa, ở trạng thái triển khai và thu gọn |
 | [VSS-01](VSS-01/) | Tên lửa Tia Chớp, do VSSL-01 mang phóng |
+| [XTC-02](XTC-02/) | Xe thiết giáp chở quân bánh lốp 4x4 bơi được |
 | [XTC-03](XTC-03/) | Xe thiết giáp chở quân bánh lốp 8x8 bơi được |
 
 ## Sử dụng mô hình
@@ -22,7 +23,7 @@ Mỗi thư mục sản phẩm có ảnh `preview.png` và hai bộ tệp:
 | `print/` | STL, 3MF | Đã thu nhỏ, đơn vị milimét | In 3D |
 | `vfx/` | GLB, USDZ | Tỷ lệ thật, đơn vị mét, có vật liệu | Dựng hình, trò chơi, AR |
 
-`HVSN` có tỷ lệ in 1:350. `VSSL-01`, `VSS-01` và `XTC-03` có tỷ lệ in 1:35 nên có thể trưng bày cùng nhau.
+`HVSN` có tỷ lệ in 1:350. `VSSL-01`, `VSS-01`, `XTC-02` và `XTC-03` có tỷ lệ in 1:35 nên có thể trưng bày cùng nhau.
 
 **Các tệp in chưa sẵn sàng để in ngay.** Chúng có những mảnh rời và chi tiết quá mỏng ở tỷ lệ in.
 Hãy đọc mục "Print notes" trong `SPEC.md` của sản phẩm trước khi cắt lớp.
